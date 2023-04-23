@@ -1,8 +1,8 @@
 Welcome to the nju_cs_23 wiki!
 
 [![status](https://img.shields.io/badge/状态-更新中-yellowgreen)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![count](https://img.shields.io/badge/资源数-0-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![updatetime](https://img.shields.io/badge/最后更新-2023%2F4%2F4-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![count](https://img.shields.io/badge/资源数-1-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![updatetime](https://img.shields.io/badge/最后更新-2023%2F4%2F23-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
 [![license](https://img.shields.io/badge/许可协议-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 本Wiki收录南京大学计算机系**2023考研**经验，包含以下内容：
@@ -10,7 +10,7 @@ Welcome to the nju_cs_23 wiki!
 + [复试（机试、面试、笔试）题目回忆版及解答](#复试机试面试笔试题目回忆版及解答)
 + [初试、复试经验贴](#初试复试经验贴)
 
-本仓库采用[知识共享署名-非商业性使用-相同方式共享 4.0 国际（CC BY-NC-SA 4.0）许可协议](http://creativecommons.org/licenses/by-nc-sa/4.0/)进行许可。
+除非特别说明，本仓库内所有资源采用[知识共享署名-非商业性使用-相同方式共享 4.0 国际（CC BY-NC-SA 4.0）许可协议](http://creativecommons.org/licenses/by-nc-sa/4.0/)进行许可。
 
 访问往年相关资料，请点击[nju_csai_kaoyan](https://github.com/nju-kaoyan/nju_csai_kaoyan)项目。
 
@@ -30,11 +30,12 @@ Welcome to the nju_cs_23 wiki!
 
 # 初试、复试经验贴
 
-1. [【主题】标题（by_署名）](【主题】标题（by_署名）)
+1. [双非一战上岸南大计科学硕（by_tc）](双非一战上岸南大计科学硕（by_tc）) // 第一篇经验贴更新，撒花！
+1. [【主题】标题（by_署名）](【主题】标题（by_署名）) // 模板供参考
 
 # 关于
 
-如有任何问题均可以提交[Issue](https://github.com/nju-kaoyan/nju_cs_23/issues)或联系[LIU](https://github.com/LIU-YX-cn)（liuyuxuanchn@gmail.com）。
+如有任何问题均可以提交[Issue](https://github.com/nju-kaoyan/nju_cs_23/issues)或联系[轩](https://github.com/LIU-YX-cn)（liuyuxuanchn@gmail.com）。
 
 你也可以使用以下命令在本地访问[Wiki](https://github.com/nju-kaoyan/nju_cs_23/wiki)中的所有内容：
 
