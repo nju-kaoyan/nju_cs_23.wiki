@@ -1,7 +1,7 @@
 Welcome to the nju_cs_23 wiki!
 
 [![status](https://img.shields.io/badge/状态-更新中-yellowgreen)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![count](https://img.shields.io/badge/资源数-2-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![count](https://img.shields.io/badge/资源数-3-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
 [![updatetime](https://img.shields.io/badge/最后更新-2023%2F4%2F24-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
 [![license](https://img.shields.io/badge/许可协议-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
@@ -32,6 +32,7 @@ Welcome to the nju_cs_23 wiki!
 
 1. [双非一战上岸南大计科学硕（by_tc）](双非一战上岸南大计科学硕（by_tc）) // 第一篇经验贴更新，撒花！
 1. [天坑专业零基础二战跨考nju cs （by_lzt）](天坑专业零基础二战跨考nju-cs-（by_lzt）)
+1. [【攻略&心得】一战NJU计学400（by_CYT）](【攻略&心得】一战NJU计学400（by_CYT）)
 1. [【主题】标题（by_署名）](【主题】标题（by_署名）) // 模板供参考
 
 # 关于
