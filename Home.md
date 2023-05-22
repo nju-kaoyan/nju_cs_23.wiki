@@ -1,8 +1,8 @@
 Welcome to the nju_cs_23 wiki!
 
 [![status](https://img.shields.io/badge/状态-更新中-yellowgreen)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![count](https://img.shields.io/badge/资源数-3-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![updatetime](https://img.shields.io/badge/最后更新-2023%2F4%2F24-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![count](https://img.shields.io/badge/资源数-4-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![updatetime](https://img.shields.io/badge/最后更新-2023%2F5%2F22-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
 [![license](https://img.shields.io/badge/许可协议-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 本Wiki收录南京大学计算机系**2023考研**经验，包含以下内容：
