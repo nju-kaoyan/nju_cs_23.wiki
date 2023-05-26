@@ -1,8 +1,8 @@
 Welcome to the nju_cs_23 wiki!
 
 [![status](https://img.shields.io/badge/状态-更新中-yellowgreen)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![count](https://img.shields.io/badge/资源数-6-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
-[![updatetime](https://img.shields.io/badge/最后更新-2023%2F5%2F25-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![count](https://img.shields.io/badge/资源数-7-blue)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
+[![updatetime](https://img.shields.io/badge/最后更新-2023%2F5%2F26-green)](https://github.com/nju-kaoyan/nju_cs_23/wiki)
 [![license](https://img.shields.io/badge/许可协议-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 本Wiki收录南京大学计算机系**2023考研**经验，包含以下内容：
@@ -36,6 +36,7 @@ Welcome to the nju_cs_23 wiki!
 1. [一战NJU计专经验贴（by_可问春风）](一战NJU计专经验贴（by_可问春风）)
 1. [一战跨考NJU计专363经验&教训贴（by_和思考）](一战跨考NJU计专363经验&教训贴（by_和思考）)
 1. [【科班&本校】435？根本不是门槛（by_轩）](【科班&本校】435？根本不是门槛（by_轩）)
+1. [一战上岸计学416（by_qyh）](一战上岸计学416（by_qyh）)
 1. [【主题】标题（by_署名）](【主题】标题（by_署名）) // 模板供参考
 
 # 关于
