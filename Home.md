@@ -41,7 +41,7 @@ Welcome to the nju_cs_23 wiki!
 
 # 关于
 
-如有任何问题均可以提交[Issue](https://github.com/nju-kaoyan/nju_cs_23/issues)或联系[轩](https://github.com/LIU-YX-cn)（liuyuxuanchn@gmail.com）。
+如有任何问题均可以提交[Issue](https://github.com/nju-kaoyan/nju_cs_23/issues)或联系[轩](https://github.com/liuyuxn)（liuyuxn@hotmail.com）。
 
 你也可以使用以下命令在本地访问[Wiki](https://github.com/nju-kaoyan/nju_cs_23/wiki)中的所有内容：
 
